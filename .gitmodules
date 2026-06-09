@@ -1,0 +1,6 @@
+[submodule "penguwave"]
+	path = penguwave
+	url = https://github.com/TomerShech/penguwave.git
+[submodule "malicious-email-scorer"]
+	path = malicious-email-scorer
+	url = https://github.com/TomerShech/malicious-email-scorer.git
